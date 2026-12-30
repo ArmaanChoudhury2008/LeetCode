@@ -7,12 +7,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0001-two-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0013-roman-to-integer) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -20,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0013-roman-to-integer) |
 | [0412-fizz-buzz](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0412-fizz-buzz) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -47,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0412-fizz-buzz) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
