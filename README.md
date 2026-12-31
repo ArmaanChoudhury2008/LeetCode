@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0013-roman-to-integer) |
 | [0412-fizz-buzz](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0412-fizz-buzz) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Simulation
 |  |
 | ------- |
@@ -61,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Greedy
+|  |
+| ------- |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
 <!---LeetCode Topics End-->
