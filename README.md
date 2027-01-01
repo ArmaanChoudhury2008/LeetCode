@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0136-single-number) |
+| [0874-walking-robot-simulation](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0874-walking-robot-simulation) |
 | [1929-concatenation-of-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0013-roman-to-integer) |
+| [0874-walking-robot-simulation](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0874-walking-robot-simulation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 ## String
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0412-fizz-buzz) |
+| [0874-walking-robot-simulation](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0874-walking-robot-simulation) |
 | [1929-concatenation-of-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 ## Counting
