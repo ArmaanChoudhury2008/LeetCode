@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0874-walking-robot-simulation](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0874-walking-robot-simulation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3889-mirror-frequency-distance](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3889-mirror-frequency-distance) |
 ## String
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3889-mirror-frequency-distance](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3889-mirror-frequency-distance) |
 ## Sliding Window
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3889-mirror-frequency-distance](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3889-mirror-frequency-distance) |
 ## Graph Theory
 |  |
 | ------- |
