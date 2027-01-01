@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0136-single-number) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 ## Hash Table
 |  |
@@ -123,4 +124,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+## Divide and Conquer
+|  |
+| ------- |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 <!---LeetCode Topics End-->
