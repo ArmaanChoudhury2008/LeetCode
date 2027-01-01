@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0027-remove-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0027-remove-element](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0027-remove-element) |
 ## Dynamic Programming
 |  |
 | ------- |
