@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0136-single-number) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 ## Hash Table
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Two Pointers
 |  |
 | ------- |
@@ -117,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0136-single-number) |
+## Sorting
+|  |
+| ------- |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 <!---LeetCode Topics End-->
