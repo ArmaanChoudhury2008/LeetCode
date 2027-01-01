@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0509-fibonacci-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0509-fibonacci-number) |
 ## Manacher
 |  |
 | ------- |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0069-sqrtx) |
 | [0412-fizz-buzz](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0412-fizz-buzz) |
+| [0509-fibonacci-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0509-fibonacci-number) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Simulation
 |  |
@@ -153,4 +155,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3655-xor-after-range-multiplication-queries-ii) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
