@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0013-roman-to-integer) |
 | [0412-fizz-buzz](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0412-fizz-buzz) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Binary Search
 |  |
@@ -102,4 +104,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0278-first-bad-version) |
+## Stack
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
