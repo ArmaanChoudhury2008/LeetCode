@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0242-valid-anagram) |
 | [0874-walking-robot-simulation](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0874-walking-robot-simulation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3889-mirror-frequency-distance](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3889-mirror-frequency-distance) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3889-mirror-frequency-distance](https://github.com/ArmaanChoudhury2008/LeetCode/tree/master/3889-mirror-frequency-distance) |
 ## Sliding Window
