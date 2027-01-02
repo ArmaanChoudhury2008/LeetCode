@@ -2,20 +2,30 @@ class Solution {
 public:
     int mySqrt(int x) 
     {
-        long s = 0;
-        long d = 0;
-        if(x == 0 || x==1)
+        if(x == 0 || x == 1)
         {
             return x;
         }
-        for(long i = 0; i<=x ; i++)
+        long ans = 0;
+        long left = 0;
+        long right = x / 2;
+        while(left<=right)
         {
-            if(i*i > x)
+            long mid = left + (right - left)/2;
+            if(mid * mid == x)
             {
-                return d;
+                return mid;
             }
-            d = i;
+            else if(mid * mid < x)
+            {
+                ans = mid;
+                left = mid + 1 ; 
+            }
+            else
+            {
+                right = mid - 1;
+            }
         }
-        return d;
+        return ans;
     }
 };
